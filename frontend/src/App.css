@@ -1,0 +1,584 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&family=Zilla+Slab:wght@500;600;700&display=swap");
+
+:root {
+  --paper: #e7ebe2;
+  --paper-raised: #f1f4ec;
+
+  --ink: #1f2b2b;
+  --ink-soft: #4b5a56;
+
+  --line: #c9d0c3;
+
+  --green: #2f5233;
+  --green-deep: #1e3a22;
+
+  --stamp-red: #a13d2e;
+  --stamp-gold: #a9781f;
+  --stamp-grey: #6b6b63;
+
+  --white: #ffffff;
+
+  --font-heading: "Zilla Slab", serif;
+  --font-body: "Source Sans 3", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-shell {
+  width: min(1100px, 94%);
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--line);
+  margin-bottom: 1.5rem;
+}
+
+.brand-mark {
+  width: 58px;
+  height: 58px;
+  border: 2px solid var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--green);
+  background: var(--paper-raised);
+}
+
+.app-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 2.4rem;
+  color: var(--green-deep);
+}
+
+.app-tagline {
+  margin: 0.1rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.wallet-pill {
+  margin-left: auto;
+  border: 1px solid var(--line);
+  background: var(--paper-raised);
+  padding: 0.55rem 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.wallet-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.wallet-address {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+/* =========================================================
+   EMPTY / ROLE SCREEN
+========================================================= */
+
+.empty-state {
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  padding: 2rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.empty-state h2 {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  margin-top: 0;
+  color: var(--green-deep);
+}
+
+.empty-state p {
+  color: var(--ink-soft);
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.role-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 1.3rem;
+  text-align: left;
+  color: var(--ink);
+  transition: 0.2s ease;
+}
+
+.role-card:hover {
+  border-color: var(--green);
+  transform: translateY(-2px);
+}
+
+.role-card-label {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--green-deep);
+  margin-bottom: 0.4rem;
+}
+
+.role-card-desc {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+.section {
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.8rem;
+}
+
+.section-head h2 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.7rem;
+  color: var(--green-deep);
+}
+
+.step-mark {
+  border: 1px solid var(--green);
+  color: var(--green);
+  padding: 0.25rem 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.field input,
+.field select,
+.filter-bar input,
+.filter-bar select {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--ink);
+  padding: 0.75rem;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.field input:focus,
+.field select:focus,
+.filter-bar input:focus,
+.filter-bar select:focus {
+  border-color: var(--green);
+}
+
+.field-note {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+}
+
+.row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.actions-row {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.dashboard-actions {
+  justify-content: flex-end;
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.btn {
+  border: 1px solid var(--green);
+  background: var(--green);
+  color: white;
+  padding: 0.7rem 1rem;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--green-deep);
+  border-color: var(--green-deep);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--green);
+}
+
+.btn-outline:hover {
+  background: var(--green);
+  color: white;
+}
+
+.btn-danger {
+  background: var(--stamp-red);
+  border-color: var(--stamp-red);
+  color: white;
+}
+
+.btn-danger:hover {
+  opacity: 0.9;
+}
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.status-line {
+  margin-top: 1rem;
+  padding: 0.7rem 0.8rem;
+  border-left: 4px solid var(--stamp-gold);
+  background: rgba(169, 120, 31, 0.08);
+}
+
+.status-success {
+  border-left-color: var(--green);
+  background: rgba(47, 82, 51, 0.08);
+}
+
+.status-error {
+  border-left-color: var(--stamp-red);
+  background: rgba(161, 61, 46, 0.08);
+}
+
+.status-pending {
+  border-left-color: var(--stamp-gold);
+}
+
+.hint {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+/* =========================================================
+   RX CARD
+========================================================= */
+
+.rx-card {
+  border: 1px solid var(--line);
+  background: white;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.rx-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.rx-medicine {
+  font-weight: 700;
+  color: var(--green-deep);
+}
+
+.rx-card p {
+  margin: 0.55rem 0;
+  color: var(--ink-soft);
+  word-break: break-word;
+}
+
+/* =========================================================
+   STAMPS
+========================================================= */
+
+.stamp {
+  padding: 0.25rem 0.55rem;
+  border: 1px solid;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.stamp-active {
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.stamp-fulfilled {
+  color: var(--stamp-gold);
+  border-color: var(--stamp-gold);
+}
+
+.stamp-cancelled {
+  color: var(--stamp-grey);
+  border-color: var(--stamp-grey);
+}
+
+.stamp-expired {
+  color: var(--stamp-red);
+  border-color: var(--stamp-red);
+  font-weight: 600;
+}
+
+/* =========================================================
+   EXPIRY
+========================================================= */
+
+.rx-card-expired {
+  border-color: var(--stamp-red);
+}
+
+.expiry-warning {
+  margin-top: 0.8rem;
+  padding: 0.65rem;
+  border: 1px solid var(--stamp-red);
+  background: rgba(161, 61, 46, 0.08);
+  color: var(--stamp-red);
+  font-weight: 600;
+}
+
+.verify-ok {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.verify-bad {
+  color: var(--stamp-red);
+  font-weight: 600;
+}
+
+/* =========================================================
+   FILTER / SEARCH
+========================================================= */
+
+.filter-bar {
+  display: grid;
+  grid-template-columns: 1fr 180px;
+  gap: 0.7rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* =========================================================
+   HISTORY
+========================================================= */
+
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.history-grid .rx-card {
+  margin-top: 0;
+}
+
+/* =========================================================
+   QR
+========================================================= */
+
+.qr-block {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border: 1px dashed var(--line);
+  text-align: center;
+  background: var(--paper);
+}
+
+.qr-block svg {
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+}
+
+.qr-reader-box {
+  width: 280px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.qr-file-reader {
+  width: 250px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* =========================================================
+   PATIENT
+========================================================= */
+
+.patient-register-box {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px dashed var(--line);
+  background: var(--paper);
+}
+
+/* =========================================================
+   FULFILL
+========================================================= */
+
+.fulfill-form {
+  margin-top: 1rem;
+  border-top: 1px dashed var(--line);
+  padding-top: 1rem;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.app-footer {
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  padding-top: 1rem;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 850px) {
+  .role-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .history-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .app-shell {
+    width: 92%;
+    padding-top: 1rem;
+  }
+
+  .app-header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .wallet-pill {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .row-2 {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .filter-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 1rem;
+  }
+
+  .section-head {
+    align-items: flex-start;
+  }
+
+  .section-head h2 {
+    font-size: 1.4rem;
+  }
+
+  .rx-card-top {
+    flex-direction: column;
+  }
+
+  .actions-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actions-row .btn {
+    width: 100%;
+  }
+}
