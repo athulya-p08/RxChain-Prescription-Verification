@@ -55,23 +55,15 @@ The application supports **Active, Fulfilled, and Cancelled** prescription state
 ### Role selection
 ![Role selection](screenshots/role_selection.png)
 
-### Admin
+### Admin Dashboard
 
 ![Admin dashboard](screenshots/admin_dashboard.png)
 
-| Register a doctor | Register a pharmacy |
+| Doctor Registration | Pharmacy Registration |
 |---|---|
 | ![Doctor registration](screenshots/doctor_registration.png) | ![Pharmacy registration](screenshots/pharmacy_registration.png) |
 
-| Deactivate a doctor | Activate a doctor |
-|---|---|
-| ![Deactivate doctor](screenshots/deactivate_doctor.png) | ![Activate doctor](screenshots/activate_doctor.png) |
-
-| Deactivate a pharmacy | Activate a pharmacy |
-|---|---|
-| ![Deactivate pharmacy](screenshots/deactivate_pharmacy.png) | ![Activate pharmacy](screenshots/activate_pharmacy.png) |
-
-### Doctor
+### Doctor Dashboard
 
 ![Doctor dashboard](screenshots/doctor_dashboard.png)
 
@@ -79,7 +71,7 @@ The application supports **Active, Fulfilled, and Cancelled** prescription state
 |---|---|
 | ![Prescription created](screenshots/prescription_created.png) | ![QR code generated](screenshots/qrcode_generated.png) |
 
-| Issued prescriptions | Issued prescriptions (continued) |
+| Issued prescriptions | Issued prescriptions-2 |
 |---|---|
 | ![Issued prescription](screenshots/issued_prescription.png) | ![Issued prescription 2](screenshots/issued_prescription2.png) |
 
@@ -87,33 +79,41 @@ The application supports **Active, Fulfilled, and Cancelled** prescription state
 
 ![All prescriptions](screenshots/all_prescriptions.png)
 
-### Pharmacy
+### Pharmacy Dashboard
 
 ![Pharmacy dashboard](screenshots/pharmacy_dashboard.png)
 
-| Prescription lookup | Prescription lookup (continued) |
+| Prescription lookup | Prescription lookup-2 |
 |---|---|
 | ![Prescription lookup](screenshots/prescription_lookup.png) | ![Prescription lookup 2](screenshots/prescription_lookup2.png) |
 
-| Verification | Fulfilled |
+| Prescription Verification | Fulfilled Verification |
 |---|---|
 | ![Prescription verification](screenshots/prescription_verification.png) | ![Fulfilled verification](screenshots/fulfilled_verification.png) |
 
-**Altered details rejected (hash mismatch)**
+**Tampered Verification (hash mismatch)**
 
 ![Tampered verification](screenshots/tampered_verification.png)
 
-### Patient
+### Patient Dashboard
 
 ![Patient dashboard](screenshots/patient_dashboard.png)
 
-| Prescription history | A prescription |
+| Prescription history | Patient prescription |
 |---|---|
 | ![Patient prescription history](screenshots/patient_presc_history.png) | ![Patient prescription](screenshots/patient_prescription.png) |
 
 **A second patient wallet's prescriptions**
 
 ![Second patient prescriptions](screenshots/patient2_prescription.png)
+
+| Deactivate doctor | Activate doctor |
+|---|---|
+| ![Deactivate doctor](screenshots/deactivate_doctor.png) | ![Activate doctor](screenshots/activate_doctor.png) |
+
+| Deactivate pharmacy | Activate pharmacy |
+|---|---|
+| ![Deactivate pharmacy](screenshots/deactivate_pharmacy.png) | ![Activate pharmacy](screenshots/activate_pharmacy.png) |
 
 ## Project structure
 
