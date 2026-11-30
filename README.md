@@ -156,6 +156,7 @@ npx hardhat run scripts/deploy.js --network localhost
 Copy the contract ABI into the frontend, and set the deployed address in `frontend/src/contract-address.js` if it differs from the existing value:
 
 ```powershell
+cd frontend
 copy artifacts\contracts\prescription-verification.sol\PrescriptionVerification.json frontend\src\PrescriptionVerification.json
 ```
 
